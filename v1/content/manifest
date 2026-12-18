@@ -1,0 +1,13 @@
+{
+  "mode": "dummy",
+  "version": 2,
+  "packs": [
+    {
+      "id": "starter",
+      "version": 2,
+      "hash": "31eeaafd18e99e6f",
+      "published_at": "2026-12-18T09:09:44.263Z",
+      "bytes": 9935333
+    }
+  ]
+}
